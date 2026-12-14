@@ -163,13 +163,14 @@ section[id]{scroll-margin-top:72px}
 .hero-media{position:absolute;inset:0;z-index:0}
 .hero-media img{
   width:100%;height:100%;object-fit:cover;object-position:52% 40%;
-  filter:grayscale(.24) contrast(1.03) brightness(.84);
+  filter:grayscale(.18) contrast(1.03) brightness(.92);
+  object-position:50% 30%;
 }
 .hero-media::after{
   content:"";position:absolute;inset:0;
   background:
-    linear-gradient(180deg,rgba(20,22,26,.88) 0%,rgba(20,22,26,.46) 32%,rgba(20,22,26,.68) 64%,var(--ink) 100%),
-    linear-gradient(90deg,rgba(20,22,26,.96) 0%,rgba(20,22,26,.8) 44%,rgba(20,22,26,.3) 76%,rgba(20,22,26,.42) 100%);
+    linear-gradient(180deg,rgba(20,22,26,.82) 0%,rgba(20,22,26,.40) 32%,rgba(20,22,26,.62) 64%,var(--ink) 100%),
+    linear-gradient(90deg,rgba(20,22,26,.93) 0%,rgba(20,22,26,.58) 44%,rgba(20,22,26,.2) 76%,rgba(20,22,26,.32) 100%);
 }
 .hero-inner{position:relative;z-index:1;display:grid;gap:clamp(30px,4vw,54px);min-width:0}
 .hero-copy{min-width:0}
@@ -237,7 +238,7 @@ section[id]{scroll-margin-top:72px}
   padding:10px;border:1px solid var(--line-dark);background:#fff;
   box-shadow:0 22px 50px -34px rgba(20,22,26,.5);
 }
-.frame img{width:100%;aspect-ratio:4/4.6;object-fit:cover;object-position:50% 46%;filter:saturate(.92) contrast(1.02);background:var(--paper-3)}
+.frame img{width:100%;aspect-ratio:4/4.6;object-fit:cover;object-position:46% 48%;filter:saturate(.92) contrast(1.02);background:var(--paper-3)}
 .about-figure figcaption{
   margin-top:12px;font-size:11.5px;line-height:1.6;color:var(--muted-dark);
   display:flex;gap:8px;
@@ -252,12 +253,15 @@ section[id]{scroll-margin-top:72px}
 .cred-k{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-ink)}
 .cred-v{font-size:14px;line-height:1.75;color:#2A2E35}
 .chips{display:grid;gap:10px;margin-top:0}
-.chips li{display:flex;gap:12px;font-size:13px;line-height:1.75;color:var(--muted-dark)}
-.chips b{flex:none;width:96px;font-weight:600;color:#2A2E35}
+.chips li{
+  display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;
+  font-size:13px;line-height:1.75;color:var(--muted-dark);word-break:keep-all;
+}
+.chips b{font-weight:600;color:#2A2E35;white-space:nowrap}
 .instructors{margin-top:26px;border-top:1px solid var(--line-dark)}
 .instructor{padding:16px 0;border-bottom:1px solid var(--line-dark)}
-.ins-name{font-size:15px;font-weight:600;color:var(--ink)}
-.ins-role{margin-left:10px;font-size:11px;font-weight:500;letter-spacing:.06em;color:var(--gold-ink)}
+.ins-name{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;font-size:15px;font-weight:600;color:var(--ink)}
+.ins-role{font-size:11px;font-weight:500;letter-spacing:.06em;line-height:1.5;color:var(--gold-ink)}
 .ins-line{margin-top:5px;font-size:13px;line-height:1.7;color:var(--muted-dark)}
 .career{
   display:grid;gap:0;margin-top:clamp(40px,6vw,72px);
@@ -267,6 +271,30 @@ section[id]{scroll-margin-top:72px}
 .career-year{font-family:var(--display);font-size:14px;letter-spacing:.06em;color:var(--gold-ink)}
 .career-text{margin-top:8px;font-size:13.5px;line-height:1.7;color:#2A2E35}
 .career-item:last-child .career-year{color:var(--ink);font-weight:600}
+
+/* ---------------------------------------------------------------
+   field gallery
+   --------------------------------------------------------------- */
+.field{background:var(--ink);color:var(--text);padding-block:clamp(64px,9vw,116px)}
+.field .sec-note{color:var(--muted)}
+.field-grid{
+  display:grid;grid-template-columns:minmax(0,1fr);min-width:0;
+  gap:clamp(24px,3.4vw,34px);margin-top:clamp(30px,4.6vw,50px);
+}
+.field-item{margin:0;min-width:0}
+.field-shot{position:relative;overflow:hidden;background:var(--ink-3);border:1px solid var(--line-soft);aspect-ratio:3/2}
+.field-item--wide .field-shot{aspect-ratio:16/9}
+.field-shot img{width:100%;height:100%;object-fit:cover;object-position:50% 44%;filter:saturate(.94) contrast(1.03);transition:transform .9s var(--ease)}
+.field-item:hover .field-shot img{transform:scale(1.015)}
+.field-cap{
+  display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;
+  margin-top:11px;font-size:12.5px;line-height:1.65;color:var(--muted);word-break:keep-all;
+}
+.field-no{font-family:var(--display);font-size:11.5px;letter-spacing:.14em;color:var(--gold);padding-top:2px}
+@media (min-width:860px){
+  .field-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.4vw,30px) clamp(16px,2vw,24px)}
+  .field-item--wide{grid-column:1/-1}
+}
 
 /* ---------------------------------------------------------------
    syllabus
@@ -644,7 +672,7 @@ section[id]{scroll-margin-top:72px}
   body.is-locked{padding-bottom:0}
   .about-figure{order:2}
   .about-body{order:1}
-  .frame img{aspect-ratio:4/3.1;object-position:50% 58%}
+  .frame img{aspect-ratio:4/3.1;object-position:46% 50%}
   .site-header{background:transparent}
   .site-header::before{
     content:"";position:absolute;left:0;right:0;top:0;height:calc(100% + 34px);z-index:-1;
@@ -655,7 +683,7 @@ section[id]{scroll-margin-top:72px}
   .site-header.is-scrolled::before{opacity:0}
   .hero{display:block;min-height:auto;padding-block:0}
   .hero-media{position:relative;height:min(44svh,360px);min-height:250px}
-  .hero-media img{object-position:52% 34%}
+  .hero-media img{object-position:46% 34%}
   .hero-media::after{
     background:linear-gradient(180deg,rgba(20,22,26,.88) 0%,rgba(20,22,26,.55) 13%,rgba(20,22,26,.16) 36%,rgba(20,22,26,.55) 76%,var(--ink) 100%);
   }
@@ -716,7 +744,7 @@ section[id]{scroll-margin-top:72px}
 <main id="main">
   <section class="hero" id="top">
     <div class="hero-media">
-      <img src="cand_1.jpg" alt="집수리 실습 수업에서 전동드릴 사용법을 설명하는 한재용 강사와 수강생들" width="960" height="960">
+      <img src="photo_hero.jpg" alt="집수리 실습 수업에서 전동드릴로 피스를 박는 시범을 보이는 한재용 강사와 지켜보는 수강생" width="1600" height="941">
     </div>
     <div class="wrap hero-inner">
       <div class="hero-copy">
@@ -779,7 +807,7 @@ section[id]{scroll-margin-top:72px}
     <div class="wrap about-grid">
       <figure class="about-figure reveal">
         <div class="frame">
-          <img src="cand_4.jpg" alt="수업을 마친 강의실. 조별 테이블과 실습용 공구가 놓여 있다" width="960" height="960" loading="lazy">
+          <img src="photo_prep.jpg" alt="수업 전 강의실 테이블에 실습 자재와 공구를 세팅하는 한재용 강사" width="1550" height="1162" loading="lazy">
         </div>
         <figcaption>수업 전 실습 준비가 끝난 강의실. 공구와 자재는 강사가 직접 준비합니다.</figcaption>
       </figure>
@@ -826,6 +854,50 @@ section[id]{scroll-margin-top:72px}
           <p class="career-year">2025.07 — 현재</p>
           <p class="career-text">더널브릿지 대표<br>집수리·셀프인테리어 강사</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="field" id="field">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="kicker">현장 스케치</p>
+          <h2 class="h2">설명은 짧게,<br>실습은 길게</h2>
+        </div>
+        <div class="sec-note">
+          <p>센터 정규 과정과 특강에서 찍은 사진입니다.<br>수강생의 얼굴과 이름표는 초상권 보호를 위해 흐림 처리했습니다.</p>
+        </div>
+      </div>
+
+      <div class="field-grid">
+        <figure class="field-item field-item--wide reveal">
+          <div class="field-shot">
+            <img src="photo_silicone.jpg" alt="실리콘 건을 장착하고 손 위치를 잡아 주는 한재용 강사와 함께 실습하는 수강생" width="1550" height="1033" loading="lazy">
+          </div>
+          <figcaption class="field-cap"><span class="field-no">01</span><span>실리콘 건 사용법 — 손 위치와 각도는 옆에서 직접 잡아 드립니다.</span></figcaption>
+        </figure>
+
+        <figure class="field-item reveal">
+          <div class="field-shot">
+            <img src="photo_electric.jpg" alt="테스터기로 전압을 확인하는 한재용 강사와 지켜보는 수강생들" width="1550" height="1033" loading="lazy">
+          </div>
+          <figcaption class="field-cap"><span class="field-no">02</span><span>전기 실습 — 테스터기로 직접 확인하고, 안전하게 교체합니다.</span></figcaption>
+        </figure>
+
+        <figure class="field-item reveal">
+          <div class="field-shot">
+            <img src="photo_drill.jpg" alt="전동드릴로 목재에 피스를 박는 시범을 보이는 한재용 강사" width="1550" height="1033" loading="lazy">
+          </div>
+          <figcaption class="field-cap"><span class="field-no">03</span><span>전동드릴 시연 — 비트 교체부터 피스 박는 각도까지.</span></figcaption>
+        </figure>
+
+        <figure class="field-item reveal">
+          <div class="field-shot">
+            <img src="photo_coaching.jpg" alt="수강생의 드릴 작업을 손을 잡고 코칭하는 한재용 강사" width="1550" height="1033" loading="lazy">
+          </div>
+          <figcaption class="field-cap"><span class="field-no">04</span><span>1:1 코칭 — 손을 잡고 힘 빼는 법부터 알려 드립니다.</span></figcaption>
+        </figure>
       </div>
     </div>
   </section>
@@ -1042,8 +1114,8 @@ section[id]{scroll-margin-top:72px}
         },
         {
           name: '장혜지',
-          role: '강사 · 블로그·콘텐츠',
-          line: '구로여성인력개발센터 등에서 블로그 과정을 진행합니다.'
+          role: 'NCS 강사 · AI 블로그 수익화 · 콘텐츠 마케팅',
+          line: '실무 마케팅 총괄 경험을 바탕으로, 여성인력개발센터에서 AI를 활용한 블로그 콘텐츠 기획 및 수익화 NCS 과정을 진행합니다.'
         }
       ]
     },
