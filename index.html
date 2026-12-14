@@ -1,0 +1,1647 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>더널브릿지 — 집수리·셀프인테리어 교육</title>
+<meta name="description" content="골조부터 마감까지 집을 직접 지어 본 현장형 강사, 더널브릿지 한쌤 한재용. 여성인력개발센터·청년센터·공공기관 출강, 6강 집수리·셀프인테리어 커리큘럼.">
+<meta name="theme-color" content="#14161A">
+<meta name="format-detection" content="telephone=no">
+<style>
+/* ---------------------------------------------------------------
+   THE NEL BRIDGE — editorial charcoal & warm gold
+   --------------------------------------------------------------- */
+:root{
+  --ink:#14161A;
+  --ink-2:#1C1F26;
+  --ink-3:#23272F;
+  --gold:#E3B778;
+  --gold-soft:rgba(227,183,120,.16);
+  --gold-line:rgba(227,183,120,.34);
+  --gold-ink:#8A6531;
+  --paper:#F6F5F2;
+  --paper-2:#EFEDE7;
+  --paper-3:#E4E1D9;
+  --text:#F6F5F2;
+  --muted:rgba(246,245,242,.58);
+  --muted-2:rgba(246,245,242,.4);
+  --muted-dark:#666C76;
+  --line:rgba(246,245,242,.14);
+  --line-soft:rgba(246,245,242,.08);
+  --line-dark:rgba(20,22,26,.14);
+  --maxw:1200px;
+  --pad:clamp(20px,5vw,64px);
+  --sans:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --display:"Bodoni Moda",Didot,"Times New Roman",serif;
+  --serif:"Hahmlet","Nanum Myeongjo",Georgia,serif;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--ink);
+  color:var(--text);
+  font-family:var(--sans);
+  font-size:16px;
+  line-height:1.7;
+  letter-spacing:-.01em;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+body.is-locked{overflow:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+h1,h2,h3,h4,p,ul,ol,figure,blockquote{margin:0}
+ul,ol{list-style:none;padding:0}
+svg{display:block}
+[hidden]{display:none !important}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+.wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:var(--pad)}
+section[id]{scroll-margin-top:72px}
+.ic{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.skip{position:absolute;left:-9999px;top:0;z-index:200;background:var(--gold);color:var(--ink);padding:10px 16px}
+.skip:focus{left:12px;top:12px}
+
+/* type */
+.kicker{
+  display:flex;align-items:center;gap:12px;
+  font-size:11px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;
+  color:var(--gold);
+}
+.kicker::before{content:"";width:26px;height:1px;background:currentColor;opacity:.8}
+.h2{
+  margin-top:18px;
+  font-size:clamp(1.68rem,1.1rem + 2.1vw,2.7rem);
+  font-weight:600;line-height:1.28;letter-spacing:-.035em;
+  word-break:keep-all;
+}
+.source{font-family:var(--display);letter-spacing:.02em}
+
+/* buttons */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  height:52px;padding:0 24px;
+  font-size:14.5px;font-weight:600;letter-spacing:.01em;
+  border:1px solid transparent;border-radius:2px;
+  transition:background-color .3s var(--ease),border-color .3s var(--ease),color .3s var(--ease),transform .3s var(--ease);
+}
+.btn .ic{width:17px;height:17px}
+.btn-gold{background:var(--gold);color:#161310}
+.btn-gold:hover{background:#EFC68F}
+.btn-ghost{border-color:rgba(246,245,242,.28);color:var(--paper)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+.btn:active{transform:translateY(1px)}
+
+/* ---------------------------------------------------------------
+   header
+   --------------------------------------------------------------- */
+.site-header{
+  position:fixed;inset:0 0 auto 0;z-index:60;
+  display:flex;align-items:center;justify-content:space-between;gap:20px;
+  padding:18px var(--pad);
+  border-bottom:1px solid transparent;
+  transition:background-color .45s var(--ease),padding .45s var(--ease),border-color .45s var(--ease),backdrop-filter .45s var(--ease);
+}
+.site-header.is-scrolled{
+  padding-block:11px;
+  background:rgba(16,18,22,.88);
+  border-bottom-color:var(--line-soft);
+  backdrop-filter:blur(16px) saturate(120%);
+  -webkit-backdrop-filter:blur(16px) saturate(120%);
+}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.brand-mark{color:var(--gold);flex:none}
+.brand-mark svg{width:30px;height:30px}
+.brand-text{display:flex;flex-direction:column;line-height:1.2}
+.brand-en{font-family:var(--display);font-size:13.5px;letter-spacing:.26em;color:var(--paper)}
+.brand-ko{margin-top:4px;font-size:9.5px;letter-spacing:.24em;color:var(--muted-2)}
+.site-nav{display:none;align-items:center;gap:30px}
+.site-nav a{
+  position:relative;font-size:13.5px;color:rgba(246,245,242,.72);
+  padding-block:4px;transition:color .25s var(--ease);
+}
+.site-nav a::after{
+  content:"";position:absolute;left:0;right:0;bottom:-2px;height:1px;
+  background:var(--gold);transform:scaleX(0);transform-origin:left;
+  transition:transform .3s var(--ease);
+}
+.site-nav a:hover{color:var(--paper)}
+.site-nav a:hover::after{transform:scaleX(1)}
+.header-actions{display:flex;align-items:center;gap:8px}
+.header-cta{
+  display:none;
+  align-items:center;height:38px;padding:0 16px;
+  font-size:12.5px;font-weight:600;letter-spacing:.02em;
+  border:1px solid rgba(227,183,120,.5);color:var(--gold);border-radius:2px;
+  transition:background-color .3s var(--ease),color .3s var(--ease);
+}
+.header-cta:hover{background:var(--gold);color:#161310}
+.admin-link{
+  display:inline-flex;align-items:center;gap:6px;
+  height:38px;padding:0 12px;font-size:11.5px;letter-spacing:.08em;
+  color:rgba(246,245,242,.55);border:1px solid transparent;border-radius:2px;
+  transition:color .25s var(--ease),border-color .25s var(--ease);
+}
+.admin-link .ic{width:14px;height:14px}
+.admin-link:hover{color:var(--gold);border-color:rgba(227,183,120,.35)}
+
+/* ---------------------------------------------------------------
+   hero
+   --------------------------------------------------------------- */
+.hero{
+  position:relative;
+  display:flex;align-items:flex-end;
+  min-height:min(96vh,900px);
+  min-height:min(96svh,900px);
+  padding-block:clamp(112px,17vh,168px) clamp(48px,7vh,80px);
+  overflow:hidden;
+}
+.hero-media{position:absolute;inset:0;z-index:0}
+.hero-media img{
+  width:100%;height:100%;object-fit:cover;object-position:52% 40%;
+  filter:grayscale(.24) contrast(1.03) brightness(.84);
+}
+.hero-media::after{
+  content:"";position:absolute;inset:0;
+  background:
+    linear-gradient(180deg,rgba(20,22,26,.88) 0%,rgba(20,22,26,.46) 32%,rgba(20,22,26,.68) 64%,var(--ink) 100%),
+    linear-gradient(90deg,rgba(20,22,26,.96) 0%,rgba(20,22,26,.8) 44%,rgba(20,22,26,.3) 76%,rgba(20,22,26,.42) 100%);
+}
+.hero-inner{position:relative;z-index:1;display:grid;gap:clamp(30px,4vw,54px);min-width:0}
+.hero-copy{min-width:0}
+.eyebrow{display:flex;align-items:center;flex-wrap:wrap;gap:12px;row-gap:8px}
+.eyebrow-en{font-family:var(--display);font-size:12px;letter-spacing:.34em;color:var(--gold)}
+.eyebrow-line{width:34px;height:1px;background:var(--gold-line)}
+.eyebrow-ko{font-size:11px;letter-spacing:.18em;color:rgba(246,245,242,.6)}
+.hero-title{
+  margin-top:clamp(20px,3vw,30px);
+  font-size:clamp(2.02rem,1.1rem + 3.7vw,4.35rem);
+  font-weight:600;line-height:1.17;letter-spacing:-.045em;
+  word-break:keep-all;
+}
+.hero-title .line{display:block}
+.hero-title .line:last-child{color:var(--gold)}
+.hero-lead{
+  margin-top:clamp(20px,2.6vw,28px);
+  max-width:33em;
+  font-size:clamp(14.5px,1.3vw,16.5px);line-height:1.85;
+  color:rgba(246,245,242,.76);
+  word-break:keep-all;
+}
+.hero-flag{
+  display:flex;align-items:flex-start;gap:9px;
+  margin-top:18px;font-size:13px;line-height:1.6;color:rgba(246,245,242,.72);
+}
+.hero-flag .ic{width:15px;height:15px;margin-top:3px;color:var(--gold);flex:none}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:clamp(26px,3.4vw,36px)}
+.hero-aside{min-width:0}
+.aside-label{
+  font-size:10px;letter-spacing:.26em;color:var(--muted-2);text-transform:uppercase;
+}
+.aside-list{display:grid;gap:10px;margin-top:14px}
+.aside-list li{
+  display:flex;align-items:baseline;justify-content:space-between;gap:18px;
+  padding-top:10px;border-top:1px solid var(--line-soft);font-size:12.5px;
+}
+.aside-list span{color:var(--muted-2);letter-spacing:.02em;white-space:nowrap}
+.aside-list b{font-weight:500;color:rgba(246,245,242,.92);text-align:right}
+.aside-note{margin-top:16px;font-size:11.5px;line-height:1.7;color:var(--muted-2)}
+
+/* ---------------------------------------------------------------
+   stats
+   --------------------------------------------------------------- */
+.stats{background:var(--ink-2);border-block:1px solid var(--line-soft)}
+.stats-grid{display:grid;grid-template-columns:repeat(2,1fr)}
+.stat{padding:clamp(26px,4vw,40px) 0 clamp(24px,3.4vw,34px);border-top:1px solid var(--line-soft)}
+.stat:nth-child(odd){padding-right:16px}
+.stat:nth-child(even){padding-left:16px;border-left:1px solid var(--line-soft)}
+.stat:nth-child(-n+2){border-top:0}
+.stat-num{
+  font-family:var(--display);font-size:clamp(26px,3.6vw,42px);line-height:1.1;
+  color:var(--gold);letter-spacing:.01em;
+}
+.stat-label{margin-top:8px;font-size:11.5px;letter-spacing:.06em;color:var(--muted-2)}
+
+/* ---------------------------------------------------------------
+   about
+   --------------------------------------------------------------- */
+.about{background:var(--paper);color:var(--ink);padding-block:clamp(64px,9vw,116px)}
+.about .kicker{color:var(--gold-ink)}
+.about-grid{display:grid;gap:clamp(34px,5vw,68px);min-width:0}
+.about-figure{margin:0}
+.frame{
+  padding:10px;border:1px solid var(--line-dark);background:#fff;
+  box-shadow:0 22px 50px -34px rgba(20,22,26,.5);
+}
+.frame img{width:100%;aspect-ratio:4/4.6;object-fit:cover;object-position:50% 46%;filter:saturate(.92) contrast(1.02);background:var(--paper-3)}
+.about-figure figcaption{
+  margin-top:12px;font-size:11.5px;line-height:1.6;color:var(--muted-dark);
+  display:flex;gap:8px;
+}
+.about-figure figcaption::before{content:"";width:16px;height:1px;background:var(--gold-ink);margin-top:9px;flex:none}
+.about-body{min-width:0}
+.prose{margin-top:22px;max-width:34em}
+.prose p{font-size:15px;line-height:1.9;color:#3A3F47;word-break:keep-all}
+.prose p + p{margin-top:16px}
+.creds{margin-top:30px;border-top:1px solid var(--line-dark)}
+.credit{display:grid;gap:6px;padding:16px 0;border-bottom:1px solid var(--line-dark)}
+.cred-k{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-ink)}
+.cred-v{font-size:14px;line-height:1.75;color:#2A2E35}
+.chips{display:grid;gap:10px;margin-top:0}
+.chips li{display:flex;gap:12px;font-size:13px;line-height:1.75;color:var(--muted-dark)}
+.chips b{flex:none;width:96px;font-weight:600;color:#2A2E35}
+.instructors{margin-top:26px;border-top:1px solid var(--line-dark)}
+.instructor{padding:16px 0;border-bottom:1px solid var(--line-dark)}
+.ins-name{font-size:15px;font-weight:600;color:var(--ink)}
+.ins-role{margin-left:10px;font-size:11px;font-weight:500;letter-spacing:.06em;color:var(--gold-ink)}
+.ins-line{margin-top:5px;font-size:13px;line-height:1.7;color:var(--muted-dark)}
+.career{
+  display:grid;gap:0;margin-top:clamp(40px,6vw,72px);
+  border-top:1px solid var(--line-dark);
+}
+.career-item{padding:20px 0;border-bottom:1px solid var(--line-dark)}
+.career-year{font-family:var(--display);font-size:14px;letter-spacing:.06em;color:var(--gold-ink)}
+.career-text{margin-top:8px;font-size:13.5px;line-height:1.7;color:#2A2E35}
+.career-item:last-child .career-year{color:var(--ink);font-weight:600}
+
+/* ---------------------------------------------------------------
+   syllabus
+   --------------------------------------------------------------- */
+.syllabus{background:var(--paper-2);color:var(--ink);padding-block:clamp(64px,9vw,116px)}
+.syllabus .kicker{color:var(--gold-ink)}
+.sec-head{display:grid;gap:20px;min-width:0}
+.sec-note{font-size:13px;line-height:1.85;color:var(--muted-dark);word-break:keep-all}
+.syl-list{margin-top:clamp(32px,5vw,52px);border-top:1px solid rgba(20,22,26,.22)}
+.syl-row{
+  display:grid;grid-template-columns:44px minmax(0,1fr) 26px;gap:14px;
+  align-items:start;padding:24px 0;border-bottom:1px solid var(--line-dark);
+}
+.syl-no{font-family:var(--display);font-size:19px;line-height:1.2;color:var(--gold-ink);padding-top:3px}
+.syl-title{font-size:clamp(16px,1.5vw,19px);font-weight:600;letter-spacing:-.02em}
+.syl-desc{margin-top:7px;font-size:13.5px;line-height:1.8;color:var(--muted-dark);word-break:keep-all}
+.syl-icon{margin-top:4px;color:var(--gold-ink);opacity:.6}
+.syl-icon .ic{width:22px;height:22px;stroke-width:1.2}
+.prep{
+  display:grid;gap:22px;margin-top:clamp(34px,5vw,54px);padding-top:26px;
+  border-top:1px solid var(--line-dark);
+}
+.prep-k{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-ink)}
+.prep-v{margin-top:9px;font-size:13.5px;line-height:1.8;color:#2A2E35;word-break:keep-all}
+
+/* ---------------------------------------------------------------
+   courses
+   --------------------------------------------------------------- */
+.courses{background:var(--ink);padding-block:clamp(64px,9vw,116px)}
+.courses .sec-note{color:var(--muted)}
+.course-grid{display:grid;gap:14px;margin-top:clamp(30px,4.6vw,46px);min-width:0}
+.course{
+  position:relative;display:flex;flex-direction:column;gap:clamp(18px,2.6vw,26px);
+  padding:clamp(22px,3vw,32px);
+  border:1px solid var(--line-soft);
+  background:linear-gradient(165deg,rgba(246,245,242,.045),rgba(246,245,242,.012));
+  transition:border-color .35s var(--ease),transform .35s var(--ease),background-color .35s var(--ease);
+}
+.course::before{
+  content:"";position:absolute;left:0;top:0;width:2px;height:0;background:var(--gold);
+  transition:height .45s var(--ease);
+}
+.course:hover{border-color:rgba(227,183,120,.32);transform:translateY(-3px)}
+.course:hover::before{height:100%}
+.course-top{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.course-center{font-size:11px;letter-spacing:.14em;color:rgba(246,245,242,.62);text-transform:uppercase}
+.badge{
+  display:inline-flex;align-items:center;gap:6px;flex:none;
+  height:25px;padding:0 13px;border-radius:999px;white-space:nowrap;
+  font-size:10.5px;font-weight:600;letter-spacing:.04em;
+}
+.badge::before{content:"";width:5px;height:5px;border-radius:50%;background:currentColor}
+.badge-open{color:var(--gold);background:var(--gold-soft)}
+.badge-closed{color:rgba(246,245,242,.5);border:1px solid var(--line)}
+.badge-closed::before{opacity:.5}
+.course-title{
+  font-size:clamp(1.16rem,.95rem + .8vw,1.45rem);font-weight:600;line-height:1.4;
+  letter-spacing:-.03em;word-break:keep-all;
+}
+.course-meta{font-size:13px;line-height:1.7;color:rgba(246,245,242,.62);word-break:keep-all}
+.course-foot{
+  display:flex;align-items:flex-end;justify-content:space-between;gap:14px;
+  margin-top:auto;padding-top:16px;border-top:1px solid var(--line-soft);
+}
+.course-date{display:flex;align-items:baseline;flex-wrap:wrap;gap:7px}
+.course-date .d{font-family:var(--display);font-size:16px;letter-spacing:.04em;color:var(--paper)}
+.course-date .dow{font-size:12px;color:var(--muted-2)}
+.dday{
+  margin-left:2px;padding:2px 7px;border:1px solid var(--gold-line);border-radius:2px;
+  font-size:10.5px;letter-spacing:.06em;color:var(--gold);
+}
+.course-tel{
+  display:inline-flex;align-items:center;gap:6px;flex:none;
+  font-size:12.5px;color:rgba(246,245,242,.78);
+  transition:color .25s var(--ease);
+}
+.course-tel .ic{width:13px;height:13px;opacity:.6}
+.course-tel:hover{color:var(--gold)}
+.course.is-closed{opacity:.62}
+.course.is-closed:hover{transform:none;border-color:var(--line-soft)}
+.course.is-closed::before{display:none}
+.course-empty{
+  padding:26px 0;border-top:1px solid var(--line-soft);
+  font-size:13.5px;color:var(--muted-2);
+}
+.course-foot-note{
+  margin-top:22px;padding-top:16px;border-top:1px solid var(--line-soft);
+  font-size:11.5px;line-height:1.75;color:var(--muted-2);
+}
+
+/* ---------------------------------------------------------------
+   contact
+   --------------------------------------------------------------- */
+.contact{background:var(--ink-2);padding-block:clamp(64px,9vw,116px);border-top:1px solid var(--line-soft)}
+.contact-grid{display:grid;gap:clamp(34px,5vw,64px);min-width:0}
+.contact-h{font-size:clamp(1.7rem,1.1rem + 2vw,2.6rem)}
+.contact-lead{margin-top:20px;max-width:30em;font-size:14px;line-height:1.9;color:rgba(246,245,242,.66);word-break:keep-all}
+.channels{display:grid;gap:1px;background:var(--line-soft);min-width:0}
+.channel{
+  display:flex;align-items:center;gap:14px;
+  padding:clamp(18px,2.6vw,24px) clamp(16px,2.6vw,22px);
+  background:var(--ink-2);
+  transition:background-color .3s var(--ease),color .3s var(--ease);
+}
+.channel:hover{background:rgba(246,245,242,.045)}
+.channel-icon{
+  display:grid;place-items:center;flex:none;
+  width:42px;height:42px;border:1px solid var(--line);border-radius:2px;color:var(--gold);
+  transition:border-color .3s var(--ease),background-color .3s var(--ease);
+}
+.channel-icon .ic{width:18px;height:18px}
+.channel:hover .channel-icon{border-color:var(--gold-line);background:var(--gold-soft)}
+.channel-body{min-width:0;flex:1}
+.channel-label{display:block;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:rgba(246,245,242,.48)}
+.channel-value{
+  display:block;margin-top:5px;font-size:14.5px;font-weight:500;color:var(--paper);
+  overflow-wrap:anywhere;
+}
+.channel-arrow{flex:none;color:rgba(246,245,242,.35);transition:color .3s var(--ease),transform .3s var(--ease)}
+.channel-arrow .ic{width:17px;height:17px}
+.channel:hover .channel-arrow{color:var(--gold);transform:translate(2px,-2px)}
+
+/* ---------------------------------------------------------------
+   footer
+   --------------------------------------------------------------- */
+.site-footer{background:var(--ink);border-top:1px solid var(--line-soft);padding-block:clamp(36px,5vw,56px) calc(clamp(30px,4vw,44px))}
+.footer-inner{display:grid;gap:26px}
+.footer-brand{display:flex;align-items:center;gap:12px}
+.footer-brand .brand-mark svg{width:26px;height:26px}
+.footer-tag{margin-top:8px;font-size:11.5px;line-height:1.7;color:var(--muted-2);letter-spacing:.02em}
+.footer-nav{display:flex;flex-wrap:wrap;gap:10px 22px}
+.footer-nav a{font-size:12.5px;color:rgba(246,245,242,.6);transition:color .25s var(--ease)}
+.footer-nav a:hover{color:var(--gold)}
+.footer-meta{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:22px;border-top:1px solid var(--line-soft)}
+.footer-meta p{font-size:11px;letter-spacing:.06em;color:rgba(246,245,242,.32)}
+.footer-meta .admin-link{color:rgba(246,245,242,.45)}
+
+/* mobile quick bar */
+.mobile-bar{
+  position:fixed;left:0;right:0;bottom:0;z-index:55;
+  display:flex;gap:8px;
+  padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+  background:rgba(16,18,22,.94);
+  border-top:1px solid var(--line-soft);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+}
+.mobile-bar-btn{
+  flex:1;display:flex;align-items:center;justify-content:center;gap:8px;
+  height:46px;border-radius:2px;font-size:13.5px;font-weight:600;
+  border:1px solid rgba(246,245,242,.24);color:var(--paper);
+}
+.mobile-bar-btn .ic{width:15px;height:15px}
+.mobile-bar-btn.is-gold{background:var(--gold);color:#161310;border-color:var(--gold)}
+
+/* reveal */
+.js .reveal{opacity:0;transform:translateY(16px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.js .reveal.is-in{opacity:1;transform:none}
+
+/* ---------------------------------------------------------------
+   admin
+   --------------------------------------------------------------- */
+.admin{
+  position:fixed;inset:0;z-index:120;
+  background:var(--ink);color:var(--paper);
+  overflow-y:auto;overscroll-behavior:contain;
+  -webkit-overflow-scrolling:touch;
+}
+.admin[hidden]{display:none}
+.admin *{min-width:0}
+
+/* lock */
+.lock{min-height:100%;display:grid;place-items:center;padding:40px var(--pad) calc(40px + env(safe-area-inset-bottom))}
+.lock-card{width:100%;max-width:390px}
+.lock-mark{color:var(--gold)}
+.lock-mark svg{width:34px;height:34px}
+.lock-en{margin-top:16px;font-family:var(--display);font-size:12px;letter-spacing:.3em;color:var(--muted-2)}
+.lock-title{margin-top:10px;font-size:1.5rem;font-weight:600;letter-spacing:-.03em}
+.lock-desc{margin-top:8px;font-size:13px;line-height:1.75;color:rgba(246,245,242,.62)}
+.lock-form{margin-top:26px}
+.lock-label{display:block;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:rgba(246,245,242,.45)}
+.lock-input{
+  width:100%;margin-top:9px;height:56px;padding:0 16px;
+  background:rgba(246,245,242,.045);border:1px solid var(--line);border-radius:2px;
+  color:var(--paper);font-family:var(--display);font-size:22px;letter-spacing:.55em;text-align:center;
+  transition:border-color .25s var(--ease),background-color .25s var(--ease);
+}
+.lock-input::placeholder{color:rgba(246,245,242,.2)}
+.lock-input:focus{outline:none;border-color:var(--gold);background:rgba(227,183,120,.06)}
+.lock-input.is-error{border-color:#C4695E;animation:shake .32s}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.lock-err{margin-top:9px;font-size:12px;color:#D98B80}
+.lock-hint{margin-top:14px;font-size:11.5px;line-height:1.7;color:rgba(246,245,242,.4)}
+.lock-hint b{color:var(--gold);font-family:var(--display);letter-spacing:.1em}
+.lock-close{
+  margin-top:18px;width:100%;height:44px;font-size:12.5px;
+  color:rgba(246,245,242,.5);border:1px solid transparent;
+}
+.lock-close:hover{color:var(--paper)}
+
+/* editor */
+.admin-bar{
+  position:sticky;top:0;z-index:2;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:12px var(--pad);
+  background:rgba(16,18,22,.92);border-bottom:1px solid var(--line-soft);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+}
+.admin-bar-l{display:flex;align-items:center;gap:10px;font-size:13px}
+.admin-dot{width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.admin-bar-l b{font-weight:600;letter-spacing:.01em}
+.admin-state{
+  padding:3px 8px;border:1px solid rgba(227,183,120,.4);border-radius:2px;
+  font-size:10px;letter-spacing:.05em;color:var(--gold);
+}
+.admin-wrap{width:100%;max-width:860px;margin-inline:auto;padding:26px var(--pad) 130px}
+.admin-intro{font-size:12.5px;line-height:1.8;color:rgba(246,245,242,.55)}
+.admin-intro b{color:var(--gold);font-weight:600}
+.a-card{
+  margin-top:18px;scroll-margin-top:78px;padding:clamp(18px,3vw,26px);
+  border:1px solid var(--line-soft);background:rgba(246,245,242,.022);
+}
+.a-card-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.a-card-head h3{font-size:15px;font-weight:600;letter-spacing:-.01em}
+.a-card-head p{font-size:11.5px;color:rgba(246,245,242,.4)}
+.a-field{margin-top:16px}
+.a-field > label{
+  display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;
+  font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(246,245,242,.5);
+}
+.a-hint{font-size:10.5px;letter-spacing:0;text-transform:none;color:rgba(246,245,242,.32)}
+.a-field input,.a-field textarea{
+  width:100%;margin-top:8px;padding:12px 13px;
+  background:rgba(246,245,242,.04);border:1px solid var(--line);border-radius:2px;
+  color:var(--paper);font-family:var(--sans);font-size:14px;line-height:1.65;letter-spacing:-.01em;
+  transition:border-color .2s var(--ease),background-color .2s var(--ease);
+}
+.a-field textarea{resize:vertical;min-height:76px}
+.a-field input:focus,.a-field textarea:focus{outline:none;border-color:var(--gold);background:rgba(227,183,120,.05)}
+.a-field input[type="date"]{font-family:var(--display);letter-spacing:.06em}
+.a-row2{display:grid;gap:0 14px}
+.a-course{margin-top:14px;padding:16px;border:1px solid var(--line-soft);background:rgba(20,22,26,.5)}
+.a-course-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:2px}
+.a-course-no{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.a-icon-btn{
+  display:grid;place-items:center;width:32px;height:32px;border-radius:2px;
+  color:rgba(246,245,242,.42);border:1px solid transparent;
+  transition:color .2s var(--ease),border-color .2s var(--ease);
+}
+.a-icon-btn .ic{width:15px;height:15px}
+.a-icon-btn:hover{color:#E09A8E;border-color:rgba(224,154,142,.3)}
+.seg{display:inline-flex;margin-top:9px;border:1px solid var(--line);border-radius:2px;overflow:hidden}
+.seg button{
+  padding:9px 16px;font-size:12.5px;color:rgba(246,245,242,.6);
+  transition:background-color .2s var(--ease),color .2s var(--ease);
+}
+.seg button + button{border-left:1px solid var(--line)}
+.seg button[aria-pressed="true"]{background:var(--gold);color:#161310;font-weight:600}
+.a-add{
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  width:100%;margin-top:14px;height:46px;
+  border:1px dashed rgba(246,245,242,.22);border-radius:2px;
+  font-size:12.5px;letter-spacing:.03em;color:rgba(246,245,242,.62);
+  transition:border-color .25s var(--ease),color .25s var(--ease);
+}
+.a-add .ic{width:15px;height:15px}
+.a-add:hover{border-color:var(--gold);color:var(--gold)}
+.a-actions-inline{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+
+/* action bar */
+.admin-actions{
+  position:sticky;bottom:0;z-index:3;
+  display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+  padding:12px var(--pad) calc(12px + env(safe-area-inset-bottom));
+  background:rgba(16,18,22,.94);border-top:1px solid var(--line-soft);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+}
+.a-btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  height:46px;padding:0 20px;border-radius:2px;
+  font-size:13px;font-weight:600;letter-spacing:.01em;
+  border:1px solid transparent;transition:background-color .25s var(--ease),border-color .25s var(--ease),color .25s var(--ease);
+}
+.a-btn .ic{width:15px;height:15px}
+.a-btn.gold{background:var(--gold);color:#161310}
+.a-btn.gold:hover{background:#EFC68F}
+.a-btn.ghost{border-color:rgba(246,245,242,.22);color:rgba(246,245,242,.78)}
+.a-btn.ghost:hover{border-color:var(--gold);color:var(--gold)}
+.a-btn.quiet{color:rgba(246,245,242,.5);padding-inline:14px}
+.a-btn.quiet:hover{color:var(--paper)}
+.a-btn.sm{height:38px;padding:0 14px;font-size:12px}
+.a-btn.wide{width:100%}
+.a-btn.armed{border-color:#C4695E;color:#E09A8E}
+.admin-actions .spacer{flex:1}
+
+/* confirm sheet */
+.a-confirm{
+  position:fixed;inset:0;z-index:5;display:grid;place-items:end center;
+  background:rgba(10,11,13,.66);
+  padding:0 0 env(safe-area-inset-bottom);
+}
+.a-confirm[hidden]{display:none}
+.confirm-card{
+  width:100%;max-width:520px;margin:0 auto;
+  padding:24px clamp(20px,4vw,30px) calc(24px + env(safe-area-inset-bottom));
+  background:var(--ink-2);border-top:1px solid var(--gold-line);
+}
+.confirm-card h4{font-size:15px;font-weight:600}
+.confirm-card p{margin-top:6px;font-size:12.5px;line-height:1.7;color:rgba(246,245,242,.55)}
+.confirm-actions{display:grid;gap:8px;margin-top:18px}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));z-index:200;
+  transform:translate(-50%,14px);
+  max-width:calc(100% - 32px);
+  padding:13px 18px;border:1px solid var(--gold-line);border-radius:2px;
+  background:rgba(20,22,26,.97);color:var(--paper);
+  font-size:12.5px;line-height:1.5;text-align:center;
+  opacity:0;pointer-events:none;
+  transition:opacity .3s var(--ease),transform .3s var(--ease);
+  box-shadow:0 18px 40px -20px rgba(0,0,0,.8);
+}
+.toast.is-on{opacity:1;transform:translate(-50%,0)}
+
+/* ---------------------------------------------------------------
+   breakpoints
+   --------------------------------------------------------------- */
+@media (max-width:559px){
+  .syl-row{grid-template-columns:40px minmax(0,1fr)}
+  .syl-icon{display:none}
+}
+@media (min-width:560px){
+  .a-row2{grid-template-columns:1fr 1fr}
+  .course-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .channels{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .prep{grid-template-columns:1fr 1fr;gap:26px 32px}
+}
+@media (min-width:760px){
+  .site-nav{display:flex}
+  .header-cta{display:inline-flex}
+  .mobile-bar{display:none}
+  .about-grid{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);align-items:start}
+  .career{grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--line-dark)}
+  .career-item{padding:22px 20px 24px;border-bottom:0;border-left:1px solid var(--line-dark)}
+  .career-item:first-child{padding-left:0;border-left:0}
+  .career-item:last-child{padding-right:0}
+  .sec-head{grid-template-columns:minmax(0,1fr) minmax(0,.62fr);align-items:end;gap:36px}
+  .sec-note{padding-left:22px;border-left:1px solid var(--gold-line)}
+  .syl-row{grid-template-columns:66px minmax(0,1fr) 34px;gap:20px;padding:26px 0}
+  .syl-no{font-size:23px}
+  .hero-aside{max-width:440px}
+  .footer-inner{grid-template-columns:minmax(0,1fr) auto;align-items:center}
+  .footer-meta{grid-column:1 / -1}
+}
+@media (min-width:1024px){
+  .stats-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .stat{padding:34px 0 30px;border-top:0;border-left:1px solid var(--line-soft)}
+  .stat:first-child{border-left:0;padding-left:0}
+  .stat:nth-child(odd),.stat:nth-child(even){padding-inline:26px}
+  .stat:first-child{padding-left:0}
+  .hero-inner{grid-template-columns:minmax(0,1fr) 288px;align-items:end}
+  .hero-aside{border-left:1px solid var(--line);padding-left:30px;padding-bottom:6px}
+  .about-grid{gap:clamp(48px,5vw,76px)}
+  .prose p{font-size:15.5px}
+  .channels{gap:1px}
+  .contact-grid{grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr);align-items:start}
+  .hero-aside{max-width:none}
+}
+@media (min-width:1200px){
+  .hero-title{max-width:14.5em}
+}
+@media (max-width:759px){
+  body{padding-bottom:calc(66px + env(safe-area-inset-bottom))}
+  body.is-locked{padding-bottom:0}
+  .about-figure{order:2}
+  .about-body{order:1}
+  .frame img{aspect-ratio:4/3.1;object-position:50% 58%}
+  .site-header{background:transparent}
+  .site-header::before{
+    content:"";position:absolute;left:0;right:0;top:0;height:calc(100% + 34px);z-index:-1;
+    background:linear-gradient(180deg,rgba(16,18,22,.95) 0%,rgba(16,18,22,.72) 52%,rgba(16,18,22,0) 100%);
+    pointer-events:none;transition:opacity .3s var(--ease);
+  }
+  .site-header.is-scrolled{background:rgba(16,18,22,.92)}
+  .site-header.is-scrolled::before{opacity:0}
+  .hero{display:block;min-height:auto;padding-block:0}
+  .hero-media{position:relative;height:min(44svh,360px);min-height:250px}
+  .hero-media img{object-position:52% 34%}
+  .hero-media::after{
+    background:linear-gradient(180deg,rgba(20,22,26,.88) 0%,rgba(20,22,26,.55) 13%,rgba(20,22,26,.16) 36%,rgba(20,22,26,.55) 76%,var(--ink) 100%);
+  }
+  .hero-inner{padding-top:8px;padding-bottom:44px}
+  .hero-aside{margin-top:2px}
+  .eyebrow-line{display:none}
+  .eyebrow{gap:10px}
+  .eyebrow-en,.eyebrow-ko{width:100%}
+  .aside-list{gap:8px}
+  .aside-list li{font-size:12px}
+  .footer-inner{gap:22px}
+  .footer-meta{justify-content:space-between}
+  .btn{height:50px;padding:0 20px;font-size:14px}
+  .hero-actions .btn{flex:1 1 auto}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms !important;transition-duration:.001ms !important}
+  .js .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로 가기</a>
+
+<header class="site-header" id="siteHeader">
+  <a class="brand" href="#top" aria-label="더널브릿지, 맨 위로">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.3">
+        <path d="M2.5 15.5h19"/>
+        <path d="M2.5 15.2C6 10.4 8.3 8.8 12 8.8s6 1.6 9.5 6.4"/>
+        <path d="M7 12.4v3.1M12 8.9v6.6M17 12.4v3.1"/>
+        <path d="M5 15.5v4.2M19 15.5v4.2"/>
+      </svg>
+    </span>
+    <span class="brand-text">
+      <span class="brand-en">THE NEL BRIDGE</span>
+      <span class="brand-ko">더널브릿지 · 한쌤</span>
+    </span>
+  </a>
+
+  <nav class="site-nav" aria-label="주요 메뉴">
+    <a href="#about">강사</a>
+    <a href="#curriculum">커리큘럼</a>
+    <a href="#courses">모집 강좌</a>
+    <a href="#contact">출강 문의</a>
+  </nav>
+
+  <div class="header-actions">
+    <a class="header-cta" href="#contact">강의 문의</a>
+    <button class="admin-link" id="adminOpen" type="button" hidden>
+      <svg viewBox="0 0 24 24" class="ic"><rect x="5" y="10.5" width="14" height="9.5" rx="1.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg>
+      관리자
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="hero-media">
+      <img src="cand_1.jpg" alt="집수리 실습 수업에서 전동드릴 사용법을 설명하는 한재용 강사와 수강생들" width="960" height="960">
+    </div>
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">
+          <span class="eyebrow-en">THE NEL BRIDGE</span>
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          <span class="eyebrow-ko" id="heroEyebrow">집수리 · 셀프인테리어 교육</span>
+        </p>
+        <h1 class="hero-title" id="heroTitle"></h1>
+        <p class="hero-lead" id="heroLead"></p>
+        <p class="hero-flag">
+          <svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M4.5 12.5l4.8 4.8L19.5 7"/></svg>
+          <span id="heroNote"></span>
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#contact">
+            출강·특강 문의
+            <svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M4 12h15"/><path d="M13.5 6.5L19 12l-5.5 5.5"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#courses">모집 중인 강좌</a>
+        </div>
+      </div>
+
+      <aside class="hero-aside" aria-label="강의 개요">
+        <p class="aside-label">2026 — NOW</p>
+        <ul class="aside-list">
+          <li><span>출강 지역</span><b>서울 · 경기 · 인천</b></li>
+          <li><span>2026년 출강</span><b>62회차 · 221시간</b></li>
+          <li><span>출강 기관</span><b>12곳</b></li>
+        </ul>
+        <p class="aside-note">여성인력개발센터 · 청년센터 · 복지관 · 공공기관</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="강의 실적">
+    <div class="wrap">
+      <div class="stats-grid">
+        <div class="stat">
+          <p class="stat-num">4년 차</p>
+          <p class="stat-label">강사 경력 · 2026년 기준</p>
+        </div>
+        <div class="stat">
+          <p class="stat-num">62회차</p>
+          <p class="stat-label">2026년 출강 횟수</p>
+        </div>
+        <div class="stat">
+          <p class="stat-num">221시간</p>
+          <p class="stat-label">2026년 수업 시간</p>
+        </div>
+        <div class="stat">
+          <p class="stat-num">12곳</p>
+          <p class="stat-label">누적 출강 기관</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <figure class="about-figure reveal">
+        <div class="frame">
+          <img src="cand_4.jpg" alt="수업을 마친 강의실. 조별 테이블과 실습용 공구가 놓여 있다" width="960" height="960" loading="lazy">
+        </div>
+        <figcaption>수업 전 실습 준비가 끝난 강의실. 공구와 자재는 강사가 직접 준비합니다.</figcaption>
+      </figure>
+
+      <div class="about-body reveal">
+        <p class="kicker">강사 소개</p>
+        <h2 class="h2" id="aboutHeading">현장을 아는 강사</h2>
+        <div class="prose" id="aboutBody"></div>
+
+        <div class="creds">
+          <div class="credit">
+            <p class="cred-k">자격</p>
+            <p class="cred-v">변전전기기원 2급 (한국전기공사협회)<br>36kV 전력케이블 접속</p>
+          </div>
+          <div class="credit">
+            <p class="cred-k">주요 출강처</p>
+            <ul class="chips">
+              <li><b>여성인력개발센터</b>서초 · 구로 · 서대문 · 수원 · 성남</li>
+              <li><b>청년센터</b>서초 · 강동 · 성동 (청년도전지원사업)</li>
+              <li><b>복지관·공공기관</b>용산구청 · 제물포이모작지원센터 · 성내종합사회복지관 · 번오마을종합사회복지관</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="instructors" id="instructors" aria-label="더널브릿지 강사"></div>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <div class="career reveal" aria-label="경력">
+        <div class="career-item">
+          <p class="career-year">2012 — 2017</p>
+          <p class="career-text">호텔 · 아파트 · 쇼핑몰<br>전기·기계설비 프리랜서</p>
+        </div>
+        <div class="career-item">
+          <p class="career-year">2018 — 2020</p>
+          <p class="career-text">한국전력공사<br>변전공사</p>
+        </div>
+        <div class="career-item">
+          <p class="career-year">2020.12 — 2022.10</p>
+          <p class="career-text">코아디자인박스 대표<br>이동식주택 제작</p>
+        </div>
+        <div class="career-item">
+          <p class="career-year">2025.07 — 현재</p>
+          <p class="career-text">더널브릿지 대표<br>집수리·셀프인테리어 강사</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="syllabus" id="curriculum">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="kicker">6강 커리큘럼</p>
+          <h2 class="h2">여섯 번의 수업,<br>손에 남는 기술</h2>
+        </div>
+        <div class="sec-note">
+          <p id="sylNote"></p>
+        </div>
+      </div>
+
+      <div class="syl-list" id="sylList"></div>
+
+      <div class="prep">
+        <div class="prep-item">
+          <p class="prep-k">강사가 챙깁니다</p>
+          <p class="prep-v">전동드릴 · 실리콘건 · 공구 세트 · 실습 자재를 차량으로 직접 운반합니다.</p>
+        </div>
+        <div class="prep-item">
+          <p class="prep-k">센터에 부탁드립니다</p>
+          <p class="prep-v">강의실 · 조별 테이블 · 콘센트 · 프로젝터<br>강사 차량 주차 지원 (공구·자재 운반 필수)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="courses" id="courses">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="kicker">모집 중인 강좌</p>
+          <h2 class="h2">지금 접수 중인 과정</h2>
+        </div>
+        <div class="sec-note">
+          <p id="courseNote"></p>
+        </div>
+      </div>
+
+      <div class="course-grid" id="courseList"></div>
+
+      <p class="course-foot-note">개강 일정과 수강료는 각 센터 안내를 따릅니다. 접수와 결제는 센터로 문의해 주세요.</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact-grid">
+      <div class="contact-copy reveal">
+        <p class="kicker">출강 문의</p>
+        <h2 class="h2 contact-h">강의 일정과 구성,<br>편하게 문의하세요</h2>
+        <p class="contact-lead">여성인력개발센터·청년센터·복지관의 정규 과정부터<br>원데이 특강, NCS 맞춤 과정까지 일정과 대상에 맞춰 구성합니다.<br>센터 상황을 알려 주시면 준비물과 진행 방식을 함께 정리해 드립니다.</p>
+      </div>
+      <div class="channels reveal" id="channels"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.3">
+            <path d="M2.5 15.5h19"/>
+            <path d="M2.5 15.2C6 10.4 8.3 8.8 12 8.8s6 1.6 9.5 6.4"/>
+            <path d="M7 12.4v3.1M12 8.9v6.6M17 12.4v3.1"/>
+            <path d="M5 15.5v4.2M19 15.5v4.2"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-en">THE NEL BRIDGE</span>
+          <span class="brand-ko">더널브릿지</span>
+        </span>
+      </div>
+      <p class="footer-tag">집수리 · 셀프인테리어 교육 | 한쌤 한재용</p>
+    </div>
+    <nav class="footer-nav" aria-label="바닥글 메뉴">
+      <a href="#about">강사</a>
+      <a href="#curriculum">커리큘럼</a>
+      <a href="#courses">모집 강좌</a>
+      <a href="#contact">출강 문의</a>
+    </nav>
+    <div class="footer-meta">
+      <button class="admin-link" id="adminOpenFooter" type="button" hidden>
+        <svg viewBox="0 0 24 24" class="ic"><rect x="5" y="10.5" width="14" height="9.5" rx="1.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg>
+        관리자 페이지
+      </button>
+      <p>© 2026 THE NEL BRIDGE</p>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-bar" aria-label="빠른 문의">
+  <a class="mobile-bar-btn is-gold" href="https://pf.kakao.com/_yNxdxgn">
+    <svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M12 4.5c4.4 0 8 2.9 8 6.5s-3.6 6.5-8 6.5c-.8 0-1.6-.1-2.3-.3L6 19l.8-3.2C5.1 14.5 4 12.9 4 11c0-3.6 3.6-6.5 8-6.5z"/></svg>
+    카카오톡 문의
+  </a>
+  <a class="mobile-bar-btn" href="tel:+821059048923">
+    <svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M7.3 3.8h3l1.4 3.5-1.9 1.4a11.4 11.4 0 0 0 5.5 5.5l1.4-1.9 3.5 1.4v3a1.8 1.8 0 0 1-1.9 1.8C10.7 18.1 5.9 13.3 5.5 5.7a1.8 1.8 0 0 1 1.8-1.9z"/></svg>
+    전화
+  </a>
+</div>
+
+<!-- 관리자 모드 -->
+<div class="admin" id="admin" hidden>
+  <div class="lock" id="adminLock">
+    <div class="lock-card">
+      <span class="lock-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.3">
+          <path d="M2.5 15.5h19"/>
+          <path d="M2.5 15.2C6 10.4 8.3 8.8 12 8.8s6 1.6 9.5 6.4"/>
+          <path d="M7 12.4v3.1M12 8.9v6.6M17 12.4v3.1"/>
+          <path d="M5 15.5v4.2M19 15.5v4.2"/>
+        </svg>
+      </span>
+      <p class="lock-en">THE NEL BRIDGE</p>
+      <h2 class="lock-title">관리자 모드</h2>
+      <p class="lock-desc">공개 페이지의 문구와 모집 강좌를 직접 수정할 수 있습니다.</p>
+      <form class="lock-form" id="lockForm" autocomplete="off">
+        <label class="lock-label" for="lockInput">비밀번호</label>
+        <input class="lock-input" id="lockInput" type="password" inputmode="numeric" maxlength="4" placeholder="0000" aria-describedby="lockHint">
+        <p class="lock-err" id="lockErr" role="alert" hidden>비밀번호가 맞지 않습니다. 다시 입력해 주세요.</p>
+        <div style="margin-top:14px">
+          <button class="a-btn gold wide" type="submit">열기</button>
+        </div>
+      </form>
+      <p class="lock-hint" id="lockHint">체험용 비밀번호는 <b>1234</b>입니다. 실제 사이트에서는 서버 인증으로 바꿉니다.</p>
+      <button class="lock-close" id="lockClose" type="button">공개 화면으로 돌아가기</button>
+    </div>
+  </div>
+
+  <div class="admin-editor" id="adminEditor" hidden>
+    <div class="admin-bar">
+      <div class="admin-bar-l">
+        <span class="admin-dot" aria-hidden="true"></span>
+        <b>관리자 모드</b>
+        <span class="admin-state" id="dirtyPill" hidden>저장 안 됨</span>
+      </div>
+      <button class="a-btn ghost sm" id="adminView" type="button">공개 화면 보기</button>
+    </div>
+
+    <div class="admin-wrap">
+      <p class="admin-intro">문구를 고치고 <b>저장하기</b>를 누르면 공개 화면에 바로 반영됩니다. 저장한 내용은 이 기기에 보관되며, 언제든 기본값으로 되돌릴 수 있습니다.</p>
+      <div id="adminForm"></div>
+    </div>
+
+    <div class="admin-actions">
+      <button class="a-btn gold" id="saveBtn" type="button">
+        <svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M4.5 12.5l4.8 4.8L19.5 7"/></svg>
+        저장하기
+      </button>
+      <button class="a-btn ghost" id="resetBtn" type="button">기본값 복원</button>
+      <span class="spacer"></span>
+      <button class="a-btn quiet" id="closeBtn" type="button">닫기</button>
+    </div>
+
+    <div class="a-confirm" id="confirmSheet" hidden>
+      <div class="confirm-card">
+        <h4>저장하지 않은 변경이 있습니다</h4>
+        <p>지금 닫으면 고친 내용이 사라집니다.</p>
+        <div class="confirm-actions">
+          <button class="a-btn gold wide" id="saveAndClose" type="button">저장하고 닫기</button>
+          <button class="a-btn ghost wide" id="discardClose" type="button">저장하지 않고 닫기</button>
+          <button class="a-btn quiet wide" id="stayEdit" type="button">계속 수정하기</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<noscript>
+  <div style="padding:24px var(--pad);background:#1C1F26;color:#F6F5F2;font-family:var(--sans);font-size:14px">
+    이 페이지의 관리자 수정 기능은 브라우저 스크립트가 필요합니다. 내용을 보려면 스크립트를 허용해 주세요.
+  </div>
+</noscript>
+
+<script>
+(function () {
+  'use strict';
+  document.documentElement.classList.add('js');
+
+  var ADMIN_PASSWORD = '1234';
+  var UNLOCK_KEY = 'tnb.unlocked';
+  var KEYS = {
+    hero: 'tnb.hero.v1',
+    about: 'tnb.about.v1',
+    curriculum: 'tnb.curriculum.v1',
+    courses: 'tnb.courses.v1',
+    contact: 'tnb.contact.v1'
+  };
+
+  /* ---------------- default content ---------------- */
+  var DEFAULTS = {
+    hero: {
+      eyebrow: '집수리 · 셀프인테리어 교육',
+      title: '골조부터 마감까지\n집을 직접 지어 본\n현장형 강사의 실전 교육',
+      lead: '호텔과 아파트의 설비 현장, 한국전력 변전공사, 이동식주택 제작까지.\n손으로 익힌 것을 강의실에서 그대로 가르칩니다.\n전동공구와 실습 자재는 강사가 직접 챙겨 갑니다.',
+      note: '전동공구와 실습 자재는 강사가 직접 준비합니다'
+    },
+    about: {
+      heading: '현장을 아는 강사',
+      body: '인테리어·집수리 강사 4년 차입니다.\n그 전에는 호텔·아파트·쇼핑몰의 전기·기계설비를 다루는 프리랜서로 일했고,\n한국전력공사 변전공사와 이동식주택 제작 회사 코아디자인박스를 거쳤습니다.\n골조를 세우고 배관을 잇고 마감을 올려 본 경험이 강의의 순서와 디테일을 만듭니다.\n\n수업은 설명보다 손이 먼저 움직입니다.\n센터에는 넓은 테이블과 콘센트, 차량 주차 공간만 준비해 주시면,\n공구와 자재는 강사가 차량으로 직접 가져갑니다. 수강생이 공구를 따로 준비할 필요는 없습니다.',
+      instructors: [
+        {
+          name: '한재용',
+          role: '대표 · 집수리·셀프인테리어 강사',
+          line: '전기·기계설비 현장과 변전공사, 이동식주택 제작을 거쳐 지금은 강의합니다.'
+        },
+        {
+          name: '장혜지',
+          role: '강사 · 블로그·콘텐츠',
+          line: '구로여성인력개발센터 등에서 블로그 과정을 진행합니다.'
+        }
+      ]
+    },
+    curriculum: {
+      note: '정규 과정은 18시간이 기준입니다.\n주간은 6시간 3회, 야간은 3시간 6회로 구성하고,\n특강·원데이·NCS 과정은 기관 일정과 대상에 맞춰 다시 짭니다.',
+      items: [
+        { title: '공구안전', icon: 'shield', desc: '안전 없이는 기술도 편리함도 없습니다.\n작업복과 보호구, 공구의 올바른 사용법과 정리부터 시작합니다.' },
+        { title: '전동드릴', icon: 'drill', desc: '드릴과 비트, 나사의 종류를 익히고\n벽 선반과 블라인드를 직접 설치합니다.' },
+        { title: '실리콘', icon: 'silicone', desc: '욕실 도기와 타일의 구조를 이해하고,\n실리콘 건을 장착해 ㄱ자 마감을 실습합니다.' },
+        { title: '수도', icon: 'water', desc: '세탁기·샤워·싱크대 수전을 분해하고 다시 결합하며\n누수 없이 조이는 법을 익힙니다.' },
+        { title: '전기', icon: 'bolt', desc: '멀티탭을 직접 만들고\n콘센트와 스위치를 안전하게 교체합니다.' },
+        { title: '문고리 & 방충망', icon: 'door', desc: '방충망의 종류와 창틀에서 창문을 빼는 법을 배우고,\n방문 손잡이를 교체합니다.' }
+      ]
+    },
+    courses: {
+      note: '센터 접수 일정에 따라 조기 마감될 수 있습니다. 과정별 문의는 각 센터로 연락해 주세요.',
+      items: [
+        { center: '서초여성인력개발센터', title: '집수리·셀프인테리어 (평일 야간)', start: '2027-01-07', meta: '평일 야간 과정', tel: '02-6929-0011', status: 'open' },
+        { center: '서초여성인력개발센터', title: '집수리·셀프인테리어 (주말반)', start: '2027-01-09', meta: '주말 과정', tel: '02-6929-0011', status: 'open' },
+        { center: '구로여성인력개발센터', title: 'NCS 주거공간 수리', start: '2027-01-12', meta: '내일배움카드 과정', tel: '02-867-4456', status: 'open' },
+        { center: '서대문여성인력개발센터', title: '나혼자 집수리 (셀프인테리어)', start: '2027-02-16', meta: '화·목 19:00–22:00 · 18시간 · 수강료 220,000원 (재료비 별도 40,000원)', tel: '02-332-8661', status: 'open' }
+      ]
+    },
+    contact: {
+      channels: [
+        { icon: 'kakao', label: '카카오톡 채널', value: '채널로 문의하기', href: 'https://pf.kakao.com/_yNxdxgn' },
+        { icon: 'mail', label: '이메일', value: 'iwm00@naver.com', href: 'mailto:iwm00@naver.com' },
+        { icon: 'phone', label: '전화', value: '010-5904-8923', href: 'tel:+821059048923' },
+        { icon: 'blog', label: '블로그', value: 'blog.naver.com/ssam_h', href: 'https://blog.naver.com/ssam_h' }
+      ]
+    }
+  };
+
+  /* ---------------- inline icons (no emoji) ---------------- */
+  var ICONS = {
+    shield: '<path d="M12 3.2l7 2.9v5.1c0 4.2-2.8 7.5-6.9 9.6-4.1-2.1-6.9-5.4-6.9-9.6V6.1z"/><path d="M8.9 11.9l2.2 2.2 4.1-4.3"/>',
+    drill: '<path d="M3.8 9.6h8.4v4.2H3.8z"/><path d="M12.2 11.7h2.6"/><path d="M14.8 9.9l3.9 1.8-3.9 1.8z"/><path d="M6.3 13.8v4.4h3.2"/>',
+    silicone: '<path d="M3.8 14.4c2.5-3.4 5-3.4 7.5 0s5 3.4 7.5 0"/><path d="M8.6 4.2h6.8v3.4H8.6z"/><path d="M10.2 7.6h3.6v3.2h-3.6z"/>',
+    water: '<path d="M12 3.4c3 3.6 5.2 6.4 5.2 8.9a5.2 5.2 0 0 1-10.4 0c0-2.5 2.2-5.3 5.2-8.9z"/>',
+    bolt: '<path d="M13.4 3.2L6.2 13.4h4.7l-1.2 7.4 7.2-10.1h-4.8z"/>',
+    door: '<path d="M6.6 20.4V3.6h10.8v16.8"/><path d="M4.4 20.4h15.2"/><circle cx="14.6" cy="12" r=".9"/>',
+    kakao: '<path d="M12 4.4c4.4 0 8 2.9 8 6.5s-3.6 6.5-8 6.5c-.8 0-1.6-.1-2.3-.3L6 19.1l.8-3.2C5.1 14.4 4 12.8 4 10.9c0-3.6 3.6-6.5 8-6.5z"/>',
+    mail: '<path d="M3.6 6.4h16.8v11.2H3.6z"/><path d="M3.6 7.1l8.4 5.9 8.4-5.9"/>',
+    phone: '<path d="M7.4 3.8h2.9l1.4 3.5-2 1.4a11.4 11.4 0 0 0 5.6 5.6l1.4-2 3.5 1.4v2.9a1.9 1.9 0 0 1-1.9 1.9C10.8 18.2 5.9 13.3 5.5 5.7a1.9 1.9 0 0 1 1.9-1.9z"/>',
+    blog: '<path d="M4 20l1.1-4.6L16.6 4l3.4 3.4L8.6 19z"/><path d="M14.6 6l3.4 3.4"/>',
+    arrow: '<path d="M7.2 16.8L16.8 7.2"/><path d="M8.4 7.2h8.4v8.4"/>'
+  };
+  function icon(name, cls) {
+    var p = ICONS[name] || ICONS.shield;
+    return '<svg viewBox="0 0 24 24" class="ic ' + (cls || '') + '" aria-hidden="true" focusable="false">' + p + '</svg>';
+  }
+
+  /* ---------------- helpers ---------------- */
+  function $(sel) { return document.querySelector(sel); }
+  function clone(o) { return JSON.parse(JSON.stringify(o)); }
+  function esc(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+  function escT(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+
+  function merge(def, stored) {
+    var out = clone(def);
+    if (!stored || typeof stored !== 'object') return out;
+    Object.keys(stored).forEach(function (k) {
+      if (!(k in def)) { out[k] = stored[k]; return; }
+      if (Array.isArray(def[k])) {
+        out[k] = Array.isArray(stored[k]) ? stored[k] : clone(def[k]);
+      } else if (def[k] && typeof def[k] === 'object') {
+        out[k] = merge(def[k], stored[k]);
+      } else {
+        out[k] = stored[k];
+      }
+    });
+    return out;
+  }
+  function loadSection(key, def) {
+    try {
+      var raw = localStorage.getItem(key);
+      if (!raw) return clone(def);
+      return merge(def, JSON.parse(raw));
+    } catch (e) {
+      return clone(def);
+    }
+  }
+  function persist() {
+    try {
+      Object.keys(KEYS).forEach(function (sec) {
+        localStorage.setItem(KEYS[sec], JSON.stringify(state[sec]));
+      });
+      return true;
+    } catch (e) {
+      toast('이 브라우저에서는 저장할 수 없습니다. 저장 공간 설정을 확인해 주세요.');
+      return false;
+    }
+  }
+
+  function parseDate(iso) {
+    if (!iso) return null;
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(iso));
+    if (!m) return null;
+    return new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+  }
+  function fmtDate(iso) {
+    var d = parseDate(iso);
+    if (!d) return String(iso || '');
+    var mm = ('0' + (d.getMonth() + 1)).slice(-2);
+    var dd = ('0' + d.getDate()).slice(-2);
+    return d.getFullYear() + '. ' + mm + '. ' + dd;
+  }
+  function weekday(iso) {
+    var d = parseDate(iso);
+    if (!d) return '';
+    return ['일', '월', '화', '수', '목', '금', '토'][d.getDay()];
+  }
+  function ddayLabel(iso) {
+    var d = parseDate(iso);
+    if (!d) return null;
+    var now = new Date();
+    var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    var diff = Math.round((d - today) / 86400000);
+    if (diff === 0) return '오늘 개강';
+    if (diff > 0) return 'D-' + diff;
+    return null;
+  }
+
+  var state = {
+    hero: loadSection(KEYS.hero, DEFAULTS.hero),
+    about: loadSection(KEYS.about, DEFAULTS.about),
+    curriculum: loadSection(KEYS.curriculum, DEFAULTS.curriculum),
+    courses: loadSection(KEYS.courses, DEFAULTS.courses),
+    contact: loadSection(KEYS.contact, DEFAULTS.contact)
+  };
+
+  /* ---------------- rendering ---------------- */
+  function renderHero() {
+    var h = state.hero;
+    $('#heroEyebrow').textContent = h.eyebrow || '';
+    var lines = String(h.title || '').split('\n').filter(function (l) { return l.trim() !== ''; });
+    $('#heroTitle').innerHTML = lines.map(function (l) {
+      return '<span class="line">' + esc(l) + '</span>';
+    }).join('');
+    $('#heroLead').innerHTML = escT(h.lead || '').replace(/\n/g, '<br>');
+    $('#heroNote').textContent = h.note || '';
+    $('.hero-flag').style.display = (h.note || '').trim() ? '' : 'none';
+  }
+
+  function renderAbout() {
+    var a = state.about;
+    $('#aboutHeading').textContent = a.heading || '';
+    var paras = String(a.body || '').split(/\n\s*\n/).filter(function (p) { return p.trim() !== ''; });
+    $('#aboutBody').innerHTML = paras.map(function (p) {
+      return '<p>' + escT(p).replace(/\n/g, '<br>') + '</p>';
+    }).join('');
+    var list = Array.isArray(a.instructors) ? a.instructors : [];
+    $('#instructors').innerHTML = list.filter(function (p) { return (p.name || '').trim(); }).map(function (p) {
+      return '<div class="instructor">' +
+        '<p class="ins-name">' + esc(p.name) +
+        (p.role ? '<span class="ins-role">' + esc(p.role) + '</span>' : '') + '</p>' +
+        (p.line ? '<p class="ins-line">' + esc(p.line) + '</p>' : '') +
+        '</div>';
+    }).join('');
+  }
+
+  function renderCurriculum() {
+    var c = state.curriculum;
+    $('#sylNote').innerHTML = escT(c.note || '').replace(/\n/g, '<br>');
+    var items = Array.isArray(c.items) ? c.items : [];
+    $('#sylList').innerHTML = items.map(function (it, i) {
+      return '<article class="syl-row">' +
+        '<div class="syl-no">' + ('0' + (i + 1)).slice(-2) + '</div>' +
+        '<div class="syl-main">' +
+          '<h3 class="syl-title">' + esc(it.title) + '</h3>' +
+          (it.desc ? '<p class="syl-desc">' + escT(it.desc).replace(/\n/g, '<br>') + '</p>' : '') +
+        '</div>' +
+        '<div class="syl-icon">' + icon(it.icon) + '</div>' +
+      '</article>';
+    }).join('');
+  }
+
+  function renderCourses() {
+    var c = state.courses;
+    $('#courseNote').textContent = c.note || '';
+    var items = Array.isArray(c.items) ? c.items : [];
+    var list = $("#courseList");
+    var filled = items.filter(function (it) { return (it.title || it.center || '').trim(); });
+    if (!filled.length) {
+      list.innerHTML = '<p class="course-empty">현재 모집 중인 강좌가 없습니다. 다음 기수 일정은 출강 문의로 안내드립니다.</p>';
+      return;
+    }
+    list.innerHTML = filled.map(function (it) {
+      var closed = it.status === 'closed';
+      var dd = closed ? null : ddayLabel(it.start);
+      var tel = String(it.tel || '').replace(/[^0-9+]/g, '');
+      return '<article class="course' + (closed ? ' is-closed' : '') + '">' +
+        '<div class="course-top">' +
+          '<span class="course-center">' + esc(it.center) + '</span>' +
+          '<span class="badge ' + (closed ? 'badge-closed' : 'badge-open') + '">' + (closed ? '마감' : '모집중') + '</span>' +
+        '</div>' +
+        '<h3 class="course-title">' + esc(it.title) + '</h3>' +
+        (it.meta ? '<p class="course-meta">' + esc(it.meta) + '</p>' : '') +
+        '<div class="course-foot">' +
+          '<p class="course-date">' +
+            (it.start ? '<span class="d">' + esc(fmtDate(it.start)) + '</span>' : '') +
+            (weekday(it.start) ? '<span class="dow">(' + esc(weekday(it.start)) + ')</span>' : '') +
+            (dd ? '<span class="dday">' + esc(dd) + '</span>' : '') +
+          '</p>' +
+          (tel ? '<a class="course-tel" href="tel:' + tel + '">' + icon('phone') + '<span>' + esc(it.tel) + '</span></a>' : '') +
+        '</div>' +
+      '</article>';
+    }).join('');
+  }
+
+  function renderContact() {
+    var list = Array.isArray(state.contact.channels) ? state.contact.channels : [];
+    $('#channels').innerHTML = list.map(function (ch) {
+      var href = (ch.href || '').trim() || '#';
+      var external = /^https?:/i.test(href);
+      return '<a class="channel" href="' + esc(href) + '"' + (external ? ' rel="noopener"' : '') + '>' +
+        '<span class="channel-icon">' + icon(ch.icon) + '</span>' +
+        '<span class="channel-body">' +
+          '<span class="channel-label">' + esc(ch.label) + '</span>' +
+          '<span class="channel-value">' + esc(ch.value) + '</span>' +
+        '</span>' +
+        '<span class="channel-arrow">' + icon('arrow') + '</span>' +
+      '</a>';
+    }).join('');
+  }
+
+  function renderAll() {
+    renderHero();
+    renderAbout();
+    renderCurriculum();
+    renderCourses();
+    renderContact();
+  }
+
+  /* ---------------- header / reveal ---------------- */
+  var header = $('#siteHeader');
+  function onScroll() {
+    header.classList.toggle('is-scrolled', window.scrollY > 24);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  function initReveal() {
+    var items = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+    if (!('IntersectionObserver' in window)) {
+      items.forEach(function (el) { el.classList.add('is-in'); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          en.target.classList.add('is-in');
+          io.unobserve(en.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -12% 0px', threshold: 0.08 });
+    items.forEach(function (el) { io.observe(el); });
+  }
+
+  /* ---------------- toast ---------------- */
+  var toastTimer = null;
+  function toast(msg) {
+    var t = $('#toast');
+    t.textContent = msg;
+    t.classList.add('is-on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { t.classList.remove('is-on'); }, 2600);
+  }
+
+  /* ---------------- admin ---------------- */
+  var draft = null;
+  var dirty = false;
+  var resetArmed = false;
+  var resetTimer = null;
+
+  function openAdmin() {
+    $('#admin').hidden = false;
+    document.body.classList.add('is-locked');
+    try {
+      if (sessionStorage.getItem(UNLOCK_KEY) === '1') showEditor();
+      else showLock();
+    } catch (e) { showLock(); }
+  }
+  function showLock() {
+    $('#adminEditor').hidden = true;
+    $('#adminLock').hidden = false;
+    $('#lockInput').value = '';
+    $('#lockErr').hidden = true;
+    $('#admin').scrollTop = 0;
+    setTimeout(function () { $('#lockInput').focus(); }, 80);
+  }
+  function showEditor() {
+    $('#adminLock').hidden = true;
+    $('#adminEditor').hidden = false;
+    draft = clone(state);
+    dirty = false;
+    updateDirty();
+    buildForm();
+    $('#admin').scrollTop = 0;
+  }
+  function closeAdmin() {
+    $('#admin').hidden = true;
+    $('#confirmSheet').hidden = true;
+    document.body.classList.remove('is-locked');
+    $('#dirtyPill').hidden = true;
+    document.getElementById('adminOpen').focus({ preventScroll: true });
+  }
+  function requestClose() {
+    if (dirty) { $('#confirmSheet').hidden = false; return; }
+    closeAdmin();
+  }
+  function updateDirty() {
+    $('#dirtyPill').hidden = !dirty;
+  }
+  function markDirty() {
+    if (!dirty) { dirty = true; updateDirty(); }
+  }
+
+  function setPath(path, value) {
+    var parts = path.split('.');
+    var node = draft;
+    for (var i = 0; i < parts.length - 1; i++) {
+      var k = parts[i];
+      if (node[k] == null) node[k] = /^\d+$/.test(parts[i + 1]) ? [] : {};
+      node = node[k];
+    }
+    node[parts[parts.length - 1]] = value;
+  }
+
+  function fieldHtml(label, path, value, opts) {
+    opts = opts || {};
+    var hint = opts.hint ? '<span class="a-hint">' + esc(opts.hint) + '</span>' : '';
+    if (opts.textarea) {
+      return '<div class="a-field"><label>' + esc(label) + hint + '</label>' +
+        '<textarea rows="' + (opts.rows || 3) + '" data-path="' + path + '">' + escT(value) + '</textarea></div>';
+    }
+    return '<div class="a-field"><label>' + esc(label) + hint + '</label>' +
+      '<input type="' + (opts.type || 'text') + '" data-path="' + path + '" value="' + esc(value) + '"' +
+      (opts.placeholder ? ' placeholder="' + esc(opts.placeholder) + '"' : '') + '></div>';
+  }
+
+  function blankCourse() {
+    return { center: '', title: '', start: '', meta: '', tel: '', status: 'open' };
+  }
+
+  function buildForm() {
+    var h = draft.hero, a = draft.about, c = draft.curriculum, co = draft.courses, ct = draft.contact;
+    var html = '';
+
+    html += '<section class="a-card">' +
+      '<div class="a-card-head"><h3>첫 화면</h3><p>히어로의 큰 문구와 소개</p></div>' +
+      fieldHtml('상단 작은 문구', 'hero.eyebrow', h.eyebrow) +
+      fieldHtml('제목', 'hero.title', h.title, { textarea: true, rows: 3, hint: '줄바꿈으로 줄을 나눕니다' }) +
+      fieldHtml('소개 문단', 'hero.lead', h.lead, { textarea: true, rows: 3 }) +
+      fieldHtml('제목 아래 한 줄', 'hero.note', h.note) +
+    '</section>';
+
+    html += '<section class="a-card">' +
+      '<div class="a-card-head"><h3>강사 소개</h3><p>소개 문단과 강사 목록</p></div>' +
+      fieldHtml('제목', 'about.heading', a.heading) +
+      fieldHtml('소개 문단', 'about.body', a.body, { textarea: true, rows: 6, hint: '빈 줄로 문단을 나눕니다' });
+
+    (a.instructors || []).forEach(function (p, i) {
+      html += '<div class="a-course">' +
+        '<div class="a-course-head"><span class="a-course-no">강사 ' + (i + 1) + '</span></div>' +
+        '<div class="a-row2">' +
+          fieldHtml('이름', 'about.instructors.' + i + '.name', p.name) +
+          fieldHtml('직함', 'about.instructors.' + i + '.role', p.role) +
+        '</div>' +
+        fieldHtml('소개 한 줄', 'about.instructors.' + i + '.line', p.line) +
+      '</div>';
+    });
+    html += '</section>';
+
+    html += '<section class="a-card">' +
+      '<div class="a-card-head"><h3>6강 커리큘럼</h3><p>각 강의 제목과 설명</p></div>' +
+      fieldHtml('구성 안내', 'curriculum.note', c.note, { textarea: true, rows: 3 });
+
+    (c.items || []).forEach(function (it, i) {
+      html += '<div class="a-course">' +
+        '<div class="a-course-head"><span class="a-course-no">' + ('0' + (i + 1)).slice(-2) + '강</span>' + icon(it.icon) + '</div>' +
+        fieldHtml('제목', 'curriculum.items.' + i + '.title', it.title) +
+        fieldHtml('설명', 'curriculum.items.' + i + '.desc', it.desc, { textarea: true, rows: 2 }) +
+      '</div>';
+    });
+    html += '</section>';
+
+    html += '<section class="a-card">' +
+      '<div class="a-card-head"><h3>모집 중인 강좌</h3><p>추가·수정·삭제와 모집 상태 변경</p></div>' +
+      fieldHtml('구성 안내', 'courses.note', co.note, { textarea: true, rows: 2 });
+
+    (co.items || []).forEach(function (it, i) {
+      html += '<div class="a-course">' +
+        '<div class="a-course-head"><span class="a-course-no">강좌 ' + (i + 1) + '</span>' +
+          '<button class="a-icon-btn" type="button" data-del-course="' + i + '" aria-label="강좌 ' + (i + 1) + ' 삭제">' +
+            '<svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M4 7h16"/><path d="M9.5 7V4.8h5V7"/><path d="M6.4 7l.9 12.2h9.4L17.6 7"/><path d="M10.2 10.4v5.8M13.8 10.4v5.8"/></svg>' +
+          '</button>' +
+        '</div>' +
+        '<div class="a-row2">' +
+          fieldHtml('센터', 'courses.items.' + i + '.center', it.center) +
+          fieldHtml('개강일', 'courses.items.' + i + '.start', it.start, { type: 'date' }) +
+        '</div>' +
+        fieldHtml('과정명', 'courses.items.' + i + '.title', it.title) +
+        '<div class="a-row2">' +
+          fieldHtml('안내 (요일·시간·수강료)', 'courses.items.' + i + '.meta', it.meta) +
+          fieldHtml('센터 전화', 'courses.items.' + i + '.tel', it.tel, { placeholder: '02-000-0000' }) +
+        '</div>' +
+        '<div class="a-field"><label>모집 상태</label>' +
+          '<div class="seg" role="group" aria-label="강좌 ' + (i + 1) + ' 모집 상태">' +
+            '<button type="button" data-status-idx="' + i + '" data-status="open" aria-pressed="' + (it.status !== 'closed') + '">모집중</button>' +
+            '<button type="button" data-status-idx="' + i + '" data-status="closed" aria-pressed="' + (it.status === 'closed') + '">마감</button>' +
+          '</div>' +
+        '</div>' +
+      '</div>';
+    });
+
+    html += '<button class="a-add" type="button" id="addCourse">' +
+      '<svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>강좌 추가</button>' +
+    '</section>';
+
+    html += '<section class="a-card">' +
+      '<div class="a-card-head"><h3>연락처</h3><p>문의 채널 이름·표시 문구·링크</p></div>';
+    (ct.channels || []).forEach(function (ch, i) {
+      html += '<div class="a-course">' +
+        '<div class="a-course-head"><span class="a-course-no">' + esc(ch.label || ('채널 ' + (i + 1))) + '</span>' + icon(ch.icon) + '</div>' +
+        '<div class="a-row2">' +
+          fieldHtml('이름', 'contact.channels.' + i + '.label', ch.label) +
+          fieldHtml('표시 문구', 'contact.channels.' + i + '.value', ch.value) +
+        '</div>' +
+        fieldHtml('링크', 'contact.channels.' + i + '.href', ch.href, { hint: 'https:// 또는 mailto:' }) +
+      '</div>';
+    });
+    html += '</section>';
+
+    $('#adminForm').innerHTML = html;
+    bindForm();
+  }
+
+  function bindForm() {
+    var form = $('#adminForm');
+    Array.prototype.forEach.call(form.querySelectorAll('[data-path]'), function (el) {
+      el.addEventListener('input', function () {
+        setPath(el.getAttribute('data-path'), el.value);
+        markDirty();
+      });
+    });
+    Array.prototype.forEach.call(form.querySelectorAll('[data-del-course]'), function (btn) {
+      btn.addEventListener('click', function () {
+        draft.courses.items.splice(Number(btn.getAttribute('data-del-course')), 1);
+        markDirty();
+        buildForm();
+      });
+    });
+    Array.prototype.forEach.call(form.querySelectorAll('[data-status-idx]'), function (btn) {
+      btn.addEventListener('click', function () {
+        var i = Number(btn.getAttribute('data-status-idx'));
+        draft.courses.items[i].status = btn.getAttribute('data-status');
+        markDirty();
+        buildForm();
+      });
+    });
+    var add = form.querySelector('#addCourse');
+    if (add) add.addEventListener('click', function () {
+      draft.courses.items.push(blankCourse());
+      markDirty();
+      buildForm();
+      var rows = form.querySelectorAll('.a-course');
+      if (rows.length) rows[rows.length - 1].scrollIntoView({ block: 'center', behavior: 'smooth' });
+    });
+  }
+
+  function validateDraft() {
+    var problems = [];
+    if (!String(draft.hero.title || '').trim()) problems.push('첫 화면 제목');
+    (draft.courses.items || []).forEach(function (it, i) {
+      var any = [it.center, it.title, it.start, it.meta, it.tel].some(function (v) { return String(v || '').trim(); });
+      if (!any) return;
+      if (!String(it.center || '').trim() || !String(it.title || '').trim()) {
+        problems.push('강좌 ' + (i + 1) + '의 센터와 과정명');
+      }
+    });
+    if (problems.length) {
+      toast(problems.join(', ') + '을 입력해 주세요.');
+      return false;
+    }
+    return true;
+  }
+
+  function saveDraft() {
+    if (!validateDraft()) return false;
+    draft.courses.items = (draft.courses.items || []).filter(function (it) {
+      return [it.center, it.title, it.start, it.meta, it.tel].some(function (v) { return String(v || '').trim(); });
+    });
+    state = clone(draft);
+    if (!persist()) return false;
+    renderAll();
+    dirty = false;
+    updateDirty();
+    return true;
+  }
+
+  function resetAll() {
+    Object.keys(KEYS).forEach(function (sec) {
+      try { localStorage.removeItem(KEYS[sec]); } catch (e) {}
+    });
+    state = clone(DEFAULTS);
+    renderAll();
+    if (!$('#admin').hidden) {
+      draft = clone(DEFAULTS);
+      dirty = false;
+      updateDirty();
+      buildForm();
+    }
+    toast('기본값으로 복원했습니다.');
+  }
+
+  /* admin events */
+  $('#adminOpen').addEventListener('click', openAdmin);
+  $('#adminOpenFooter').addEventListener('click', openAdmin);
+  $('#lockClose').addEventListener('click', closeAdmin);
+  $('#adminView').addEventListener('click', requestClose);
+  $('#closeBtn').addEventListener('click', requestClose);
+
+  $('#lockForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var input = $('#lockInput');
+    if (input.value === ADMIN_PASSWORD) {
+      try { sessionStorage.setItem(UNLOCK_KEY, '1'); } catch (err) {}
+      $('#lockErr').hidden = true;
+      showEditor();
+    } else {
+      $('#lockErr').hidden = false;
+      input.classList.add('is-error');
+      setTimeout(function () { input.classList.remove('is-error'); }, 400);
+      input.select();
+    }
+  });
+
+  $('#saveBtn').addEventListener('click', function () {
+    if (saveDraft()) {
+      closeAdmin();
+      toast('저장했습니다. 공개 화면에 반영되었습니다.');
+    }
+  });
+
+  $('#resetBtn').addEventListener('click', function () {
+    if (!resetArmed) {
+      resetArmed = true;
+      $('#resetBtn').textContent = '한 번 더 누르면 복원';
+      $('#resetBtn').classList.add('armed');
+      clearTimeout(resetTimer);
+      resetTimer = setTimeout(function () {
+        resetArmed = false;
+        $('#resetBtn').textContent = '기본값 복원';
+        $('#resetBtn').classList.remove('armed');
+      }, 4200);
+      return;
+    }
+    clearTimeout(resetTimer);
+    resetArmed = false;
+    $('#resetBtn').textContent = '기본값 복원';
+    $('#resetBtn').classList.remove('armed');
+    resetAll();
+  });
+
+  $('#saveAndClose').addEventListener('click', function () {
+    if (saveDraft()) {
+      closeAdmin();
+      toast('저장했습니다. 공개 화면에 반영되었습니다.');
+    }
+  });
+  $('#discardClose').addEventListener('click', function () {
+    dirty = false;
+    closeAdmin();
+  });
+  $('#stayEdit').addEventListener('click', function () {
+    $('#confirmSheet').hidden = true;
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    if (!document.getElementById('confirmSheet').hidden) { $('#confirmSheet').hidden = true; return; }
+    if (!document.getElementById('admin').hidden) requestClose();
+  });
+
+  /* ---------------- start ---------------- */
+  renderAll();
+  initReveal();
+
+  /* keep the preview honest after a long leave-open */
+  document.addEventListener('visibilitychange', function () {
+    if (document.visibilityState === 'visible' && $('#admin').hidden) renderCourses();
+  });
+})();
+</script>
+</body>
+</html>
